@@ -1,0 +1,38 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "extendedworkbench:items/map0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "extendedworkbench:zoom": 1
+      },
+      "model": "extendedworkbench:item/map1"
+    },
+    {
+      "predicate": {
+        "extendedworkbench:zoom": 2
+      },
+      "model": "extendedworkbench:item/map2"
+    },
+    {
+      "predicate": {
+        "extendedworkbench:zoom": 3
+      },
+      "model": "extendedworkbench:item/map3"
+    },
+    {
+      "predicate": {
+        "extendedworkbench:zoom": 4
+      },
+      "model": "extendedworkbench:item/map4"
+    },
+    {
+      "predicate": {
+        "extendedworkbench:zoom": 5
+      },
+      "model": "extendedworkbench:item/map5"
+    }
+  ]
+}

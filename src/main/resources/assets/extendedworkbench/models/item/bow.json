@@ -1,0 +1,32 @@
+{
+  "parent": "item/bow",
+  "textures": {
+    "layer0": "extendedworkbench:items/bow0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "extendedworkbench:pull_ticks": 1
+      },
+      "model": "extendedworkbench:item/bow1"
+    },
+    {
+      "predicate": {
+        "extendedworkbench:pull_ticks": 16
+      },
+      "model": "extendedworkbench:item/bow2"
+    },
+    {
+      "predicate": {
+        "extendedworkbench:pull_ticks": 22
+      },
+      "model": "extendedworkbench:item/bow3"
+    },
+    {
+      "predicate": {
+        "extendedworkbench:pull_ticks": 100
+      },
+      "model": "extendedworkbench:item/bow4"
+    }
+  ]
+}

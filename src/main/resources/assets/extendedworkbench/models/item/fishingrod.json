@@ -1,0 +1,14 @@
+{
+  "parent": "item/handheld_rod",
+  "textures": {
+    "layer0": "extendedworkbench:items/fishingRod0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "cast": 1
+      },
+      "model": "extendedworkbench:item/fishingrod_cast"
+    }
+  ]
+}

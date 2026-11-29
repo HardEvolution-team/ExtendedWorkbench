@@ -1,0 +1,6 @@
+{"variants": {
+  "ext=1": {"model": "extendedworkbench:crafting_table_ext1"},
+  "ext=2": {"model": "extendedworkbench:crafting_table_ext2"},
+  "ext=3": {"model": "extendedworkbench:crafting_table_ext3"},
+  "ext=4": {"model": "extendedworkbench:crafting_table_ext4"}
+}}
