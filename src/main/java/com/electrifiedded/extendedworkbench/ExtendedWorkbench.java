@@ -28,7 +28,7 @@ import java.util.List;
 @Mod(modid = Reference.MOD_ID, name = Reference.MOD_NAME, version = Reference.VERSION, dependencies = "required-after:archaiclib@[1.53.0,)")
 public class ExtendedWorkbench {
     public static final String ORIGINAL_NAME = "extended_workbench_mod_1.7.10.jar - Extended Workbench 1.2.0.4 for 1.7.10 (by Naruto1310)";
-    public static final String ORIGINAL_URL = "https://www.curseforge.com/minecraft/mc-mods/extended-workbench";
+    public static final String ORIGINAL_URL = "https://www.curseforge.com/minecraft/mc-mods/extended-workbench/download/4581114";
     public static final String DOMAIN = "extendedworkbench";
 
     @Mod.Instance(Reference.MOD_ID)

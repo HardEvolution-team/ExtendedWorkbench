@@ -1,16 +1,27 @@
 {
   "_comment": "Where ArchaicLib downloads the original files of this port from. Edit freely; set locked=true to keep your edits when the mod updates. Files go to archaic_originals/ and are checked by sha256.",
   "port": "extendedworkbench",
-  "version": 3,
+  "version": 4,
   "locked": false,
   "files": [
     {
-      "file": "extended_workbench_mod_1.7.10.jar",
-      "name": "extended_workbench_mod_1.7.10.jar - Extended Workbench 1.2.0.4 for 1.7.10 (by Naruto1310)",
-      "sha256": "b3350773213cd12cb0638f015ce6f57ff762ad8bafa74237ab9ba250bb879ddf",
-      "size": 220299,
-      "page": "https://www.curseforge.com/minecraft/mc-mods/extended-workbench",
-      "mirrors": []
+      "file": "[1.6.2]ExtendedWorkbench v1.1.10.2.jar",
+      "name": "Extended Workbench v1.1.10.2 (by Naruto1310)",
+      "sha256": "b56ba6318a5c748fd9079fb25b29961f28c10f633321be93cdd683c573386be2",
+      "size": 175216,
+      "page": "https://www.curseforge.com/minecraft/mc-mods/extended-workbench/download/4581114",
+      "mirrors": [
+        "https://mediafilez.forgecdn.net/files/4581/114/%5B1.6.2%5DExtendedWorkbench%20v1.1.10.2.jar"
+      ],
+      "alternatives": [
+        {
+          "file": "extended_workbench_mod_1.7.10.jar",
+          "name": "Extended Workbench 1.2.0.4 for 1.7.10",
+          "sha256": "b3350773213cd12cb0638f015ce6f57ff762ad8bafa74237ab9ba250bb879ddf",
+          "size": 220299,
+          "mirrors": []
+        }
+      ]
     }
   ]
 }

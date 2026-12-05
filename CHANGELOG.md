@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2
+- ArchaicLib now downloads the original automatically from CurseForge (Extended Workbench v1.1.10.2, file 4581114); the 1.7.10 jar is still accepted if already present.
+
 ## 1.0.1
 - Joined crafting tables now get the original 1.7 top textures (top0..top3) again. Each table pairs with its first neighbouring table (-x, -z, +x, +z, as in 1.7) when that table picked it back, so pairs in rows or groups of tables are stable. Render only, nothing is saved to the world.
 
